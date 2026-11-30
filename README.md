@@ -35,12 +35,12 @@ The lists below are generated from my public GitHub repositories — new project
 
 | Project | Description |
 | --- | --- |
-| [CVE-2026-137907](https://github.com/googlesky/CVE-2026-137907) | FFmpeg 3.0 before 8.1.3 boxblur heap buffer overflow (CVE-2026-137907): query_formats accepts 32-bit float media while blur buffers hold 2 bytes per pixel. Differential ASan lab: 8.1.2 aborts with an OOB write, 8.1.3 rejects the format.… |
-| [CVE-2026-133250](https://github.com/googlesky/CVE-2026-133250) | @fastify/middie &lt;9.3.8 (CVE-2026-133250, CVSS 9.1): path-to-regexp and find-my-way disagree on crafted targets, letting unauthenticated clients reach handlers behind path-scoped auth middleware. Differential: four bypass forms succeed on… |
-| [CVE-2026-93479](https://github.com/googlesky/CVE-2026-93479) | NGINX 1.30.0-1.30.5 heap buffer overflow in script evaluation: a lazy regex map rewrites a capture after measurement, so root consumes the reserved URI space and the append overflows the heap. ASan differential: vulnerable worker aborts,… |
-| [CVE-2023-38831](https://github.com/googlesky/CVE-2023-38831) | WinRAR duplicate-name folder trick executes a hidden script. Fixed in 6.23. Differential: script extracted on vuln, archive refused on fixed |
-| [CVE-2022-29464](https://github.com/googlesky/CVE-2022-29464) | WSO2 unrestricted file upload with traversal writes a WAR under the web root. Fixed in April 2022 hotfix. Differential: WAR uploaded on vuln, refused on fixed |
-| [CVE-2021-21985](https://github.com/googlesky/CVE-2021-21985) | vCenter vSphere Client VSAN health plugin RCE. Fixed in 6.5 U3n/6.7 U3m/7.0 U2c. Differential: expression executed on vuln, refused on fixed |
+| [CVE-2026-138223](https://github.com/googlesky/CVE-2026-138223) | Databasement up to 1.7.12 toast icon template injection (CVE-2026-138223, CVSS 10.0): the toast helper concatenated the client icon argument into a rendered Blade string, compiling an injected expression. Differential: vulnerable compiles… |
+| [CVE-2026-138286](https://github.com/googlesky/CVE-2026-138286) | AutoCua up to 0.1.9 Telegram owner authentication bypass (CVE-2026-138286, CVSS 10.0): the bot let the first chat that messaged it claim ownership with no pairing secret. Differential: vulnerable grants an attacker chat, fixed denies it.… |
+| [CVE-2026-138445](https://github.com/googlesky/CVE-2026-138445) | umami up to 3.5.0 Reports API SQL injection (CVE-2026-138445, CVSS 9.9): filtersObjectToArray spread client filter fields so a crafted prefix reached unquoted PostgreSQL WHERE text. Differential: vulnerable SQL carries the injection, fixed… |
+| [CVE-2026-138444](https://github.com/googlesky/CVE-2026-138444) | CHGNet up to 0.4.2 unsafe checkpoint deserialization (CVE-2026-138444, CVSS 7.8): CHGNet.from_file used torch.load(weights_only=False), so a pickle __reduce__ gadget in a crafted checkpoint executes arbitrary commands. Differential: unsafe… |
+| [CVE-2026-138163](https://github.com/googlesky/CVE-2026-138163) | Gammu before 1.45.2 heap buffer overflow (CVE-2026-138163, CVSS 7.8): ReadWAPSettingsEntry writes Title/HomePage into a fixed four-entry array with no count check, so a crafted backup overflows it. ASan differential: vulnerable aborts with… |
+| [CVE-2026-97152](https://github.com/googlesky/CVE-2026-97152) | nanomsg before 1.2.3 WebSocket handshake buffer overflow (CVE-2026-97152, CVSS 8.6): an attacker-controlled Sec-WebSocket-Version header is formatted into a fixed response buffer with sprintf. ASan differential: 1.2.2 aborts with an… |
 
 ### Open source & community
 
