@@ -35,12 +35,12 @@ The lists below are generated from my public GitHub repositories — new project
 
 | Project | Description |
 | --- | --- |
+| [CVE-2026-144409](https://github.com/googlesky/CVE-2026-144409) | vue-i18n prototype pollution (CVE-2026-144409, HIGH): locale names like __proto__ or constructor write into Object.prototype or the global Object via merge/set APIs. Real-library differential: vuln pollutes Object.prototype, fixed ignores… |
+| [CVE-2026-142610](https://github.com/googlesky/CVE-2026-142610) | Laravel numeric exponent DoS (CVE-2026-142610, HIGH): multiple_of and field-comparison rules expand extreme scientific-notation input with arbitrary precision, exhausting memory/CPU. Differential with upstream payload: vuln expands 100M… |
+| [CVE-2026-142596](https://github.com/googlesky/CVE-2026-142596) | Mongoose sanitizeProjection bypass (CVE-2026-142596, HIGH): expression, array, nested and +path projections still include select:false fields despite sanitization. Real-library differential: vuln keeps secret expressions, fixed collapses… |
+| [CVE-2026-142652](https://github.com/googlesky/CVE-2026-142652) | Agenta span full-text SQL injection (CVE-2026-142652, HIGH): the content filter inserts the search term into SQL text, enabling blind cross-tenant tracing reads. Real SQLAlchemy differential: vuln SQL contains SLEEP(2), fixed binds the… |
+| [CVE-2026-142651](https://github.com/googlesky/CVE-2026-142651) | WhoDB unauthenticated host file read (CVE-2026-142651, HIGH): forged IsProfile and allowAllFiles from token credentials let LOAD DATA LOCAL INFILE read host files. Differential from exact trust decision: vuln exfiltrates, fixed rejects.… |
 | [CVE-2026-65840](https://github.com/googlesky/CVE-2026-65840) | Fider multi-tenant verification-key bypass (CVE-2026-65840, CRITICAL): a key issued on Tenant A authenticates on Tenant B because the lookup omits tenant_id, enabling cross-tenant takeover. Differential from exact predicate change: vuln… |
-| [CVE-2026-135390](https://github.com/googlesky/CVE-2026-135390) | Pion DTLS shared SessionStore auth bypass (CVE-2026-135390, HIGH): a malicious server resumes its outbound client session at the listener and skips PSK/client-cert checks. Differential from exact usable() code: vuln accepts cross-role… |
-| [CVE-2026-14534](https://github.com/googlesky/CVE-2026-14534) | fickling &lt;= 0.1.10 safety-check bypass (CVE-2026-14534, HIGH): _posixsubprocess, site and atexit gadgets are absent from the import denylist, so malicious pickles scan as LIKELY_SAFE. Real-library differential: 3/3 gadgets bypassed vs… |
-| [CVE-2026-69180](https://github.com/googlesky/CVE-2026-69180) | TastyIgniter payregister &lt;= 4.2.1 forged Stripe webhook (CVE-2026-69180, HIGH): with no webhook secret the unsigned body is accepted, letting an attacker mark orders paid without payment. Differential from exact upstream code: vuln accepts… |
-| [CVE-2026-10055](https://github.com/googlesky/CVE-2026-10055) | Eclipse Theia &lt; v1.73.0 request-service SSRF (CVE-2026-10055, HIGH): the backend forwards an arbitrary caller URL and returns the body, exposing internal HTTP and cloud metadata. Differential from exact upstream allowlist code: vuln… |
-| [CVE-2026-135389](https://github.com/googlesky/CVE-2026-135389) | Pion DTLS client auth bypass (CVE-2026-135389, CRITICAL): a resumable session is published before Finished and client-cert checks, so an attacker resumes an unfinished handshake past authentication. Differential from exact upstream paths:… |
 
 ### Open source & community
 
