@@ -35,12 +35,12 @@ The lists below are generated from my public GitHub repositories — new project
 
 | Project | Description |
 | --- | --- |
+| [CVE-2026-140229](https://github.com/googlesky/CVE-2026-140229) | node-tar decompression-bomb OOM (CVE-2026-140229, HIGH): the ratio guard runs after inflation, so a 65 KB zstd archive kills the process at default options. Real-library differential: vuln SIGKILLed, fixed rejects with a catchable ratio… |
+| [CVE-2026-145364](https://github.com/googlesky/CVE-2026-145364) | Istio ambient mTLS precedence bypass (CVE-2026-145364, HIGH, CVSS 8.2): a STRICT port on a PERMISSIVE/DISABLE workload is skipped under mesh-wide STRICT, allowing plaintext. Differential from exact boolean expressions: vuln skips the rule,… |
+| [CVE-2026-144419](https://github.com/googlesky/CVE-2026-144419) | Istio HTTP/2 method-case authorization bypass (CVE-2026-144419, HIGH): the :method matcher was case-sensitive, so lowercase HTTP/2 methods bypassed DENY rules. Differential: vuln forwards, fixed matches case-insensitively. Includes lab,… |
+| [CVE-2026-144408](https://github.com/googlesky/CVE-2026-144408) | vue-i18n sanitizer bypass (CVE-2026-144408, HIGH): an unterminated attribute value keeps its javascript: URL because the regexes require a closing quote, enabling stored XSS. Differential from exact upstream regexes: vuln retains the URL,… |
 | [CVE-2026-144409](https://github.com/googlesky/CVE-2026-144409) | vue-i18n prototype pollution (CVE-2026-144409, HIGH): locale names like __proto__ or constructor write into Object.prototype or the global Object via merge/set APIs. Real-library differential: vuln pollutes Object.prototype, fixed ignores… |
 | [CVE-2026-142610](https://github.com/googlesky/CVE-2026-142610) | Laravel numeric exponent DoS (CVE-2026-142610, HIGH): multiple_of and field-comparison rules expand extreme scientific-notation input with arbitrary precision, exhausting memory/CPU. Differential with upstream payload: vuln expands 100M… |
-| [CVE-2026-142596](https://github.com/googlesky/CVE-2026-142596) | Mongoose sanitizeProjection bypass (CVE-2026-142596, HIGH): expression, array, nested and +path projections still include select:false fields despite sanitization. Real-library differential: vuln keeps secret expressions, fixed collapses… |
-| [CVE-2026-142652](https://github.com/googlesky/CVE-2026-142652) | Agenta span full-text SQL injection (CVE-2026-142652, HIGH): the content filter inserts the search term into SQL text, enabling blind cross-tenant tracing reads. Real SQLAlchemy differential: vuln SQL contains SLEEP(2), fixed binds the… |
-| [CVE-2026-142651](https://github.com/googlesky/CVE-2026-142651) | WhoDB unauthenticated host file read (CVE-2026-142651, HIGH): forged IsProfile and allowAllFiles from token credentials let LOAD DATA LOCAL INFILE read host files. Differential from exact trust decision: vuln exfiltrates, fixed rejects.… |
-| [CVE-2026-65840](https://github.com/googlesky/CVE-2026-65840) | Fider multi-tenant verification-key bypass (CVE-2026-65840, CRITICAL): a key issued on Tenant A authenticates on Tenant B because the lookup omits tenant_id, enabling cross-tenant takeover. Differential from exact predicate change: vuln… |
 
 ### Open source & community
 
