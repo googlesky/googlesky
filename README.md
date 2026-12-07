@@ -35,12 +35,12 @@ The lists below are generated from my public GitHub repositories — new project
 
 | Project | Description |
 | --- | --- |
+| [CVE-2026-68548](https://github.com/googlesky/CVE-2026-68548) | Algernon authorization bypass on case-insensitive filesystems (CVE-2026-68548, CRITICAL): case-sensitive HasPrefix lets /Admin/secret.lua evade the /admin gate and read protected content. Differential from exact gate: vuln reads the file,… |
+| [CVE-2026-145240](https://github.com/googlesky/CVE-2026-145240) | Istio TPROXY mTLS bypass via stale conntrack (CVE-2026-145240, HIGH, CVSS 7.4): reusing a torn-down 4-tuple matches an ESTABLISHED divert and skips Envoy as plaintext. Differential from exact rule order: vuln diverts, fixed redirects SYN… |
+| [CVE-2026-145366](https://github.com/googlesky/CVE-2026-145366) | Istio SAN identity smuggling (CVE-2026-145366, HIGH, CVSS 8.2): a mis-tagged SAN carrying a second spiffe identity is extracted as an identity crypto/x509 never saw, enabling impersonation. Differential from exact tag handling: vuln… |
 | [CVE-2026-140229](https://github.com/googlesky/CVE-2026-140229) | node-tar decompression-bomb OOM (CVE-2026-140229, HIGH): the ratio guard runs after inflation, so a 65 KB zstd archive kills the process at default options. Real-library differential: vuln SIGKILLed, fixed rejects with a catchable ratio… |
 | [CVE-2026-145364](https://github.com/googlesky/CVE-2026-145364) | Istio ambient mTLS precedence bypass (CVE-2026-145364, HIGH, CVSS 8.2): a STRICT port on a PERMISSIVE/DISABLE workload is skipped under mesh-wide STRICT, allowing plaintext. Differential from exact boolean expressions: vuln skips the rule,… |
 | [CVE-2026-144419](https://github.com/googlesky/CVE-2026-144419) | Istio HTTP/2 method-case authorization bypass (CVE-2026-144419, HIGH): the :method matcher was case-sensitive, so lowercase HTTP/2 methods bypassed DENY rules. Differential: vuln forwards, fixed matches case-insensitively. Includes lab,… |
-| [CVE-2026-144408](https://github.com/googlesky/CVE-2026-144408) | vue-i18n sanitizer bypass (CVE-2026-144408, HIGH): an unterminated attribute value keeps its javascript: URL because the regexes require a closing quote, enabling stored XSS. Differential from exact upstream regexes: vuln retains the URL,… |
-| [CVE-2026-144409](https://github.com/googlesky/CVE-2026-144409) | vue-i18n prototype pollution (CVE-2026-144409, HIGH): locale names like __proto__ or constructor write into Object.prototype or the global Object via merge/set APIs. Real-library differential: vuln pollutes Object.prototype, fixed ignores… |
-| [CVE-2026-142610](https://github.com/googlesky/CVE-2026-142610) | Laravel numeric exponent DoS (CVE-2026-142610, HIGH): multiple_of and field-comparison rules expand extreme scientific-notation input with arbitrary precision, exhausting memory/CPU. Differential with upstream payload: vuln expands 100M… |
 
 ### Open source & community
 
