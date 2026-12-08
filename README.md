@@ -35,12 +35,12 @@ The lists below are generated from my public GitHub repositories — new project
 
 | Project | Description |
 | --- | --- |
+| [CVE-2026-64853](https://github.com/googlesky/CVE-2026-64853) | Versity Gateway CopyObject path traversal (CVE-2026-64853, HIGH): mismatched URL-decoding order lets an encoded ?versionId= separator fold ../ into the object key and read host files. Differential from exact upstream parsers: vuln folds… |
+| [CVE-2026-64854](https://github.com/googlesky/CVE-2026-64854) | Versity Gateway LDAP filter injection (CVE-2026-64854, CRITICAL): an unauthenticated access-key-id becomes a live LDAP filter and exfiltrates S3 secret keys. Differential from exact upstream code: vuln injects, fixed escapes. Includes lab,… |
+| [CVE-2026-104088](https://github.com/googlesky/CVE-2026-104088) | OpenBao &lt; v2.6.2 token creation via internal operation dispatching (CVE-2026-104088, CRITICAL): inline auth accepted ResolveRoleOperation and issued a token with policies. Differential from exact operation-type validation: vuln issues a… |
+| [CVE-2026-45051](https://github.com/googlesky/CVE-2026-45051) | OpenAM WebAuthn deserialization (CVE-2026-45051, CRITICAL): unrestricted deserialization of a storage attribute enables RCE as the application server. Differential from exact fix logic: vuln executes the gadget, fixed rejects with… |
 | [CVE-2026-68548](https://github.com/googlesky/CVE-2026-68548) | Algernon authorization bypass on case-insensitive filesystems (CVE-2026-68548, CRITICAL): case-sensitive HasPrefix lets /Admin/secret.lua evade the /admin gate and read protected content. Differential from exact gate: vuln reads the file,… |
 | [CVE-2026-145240](https://github.com/googlesky/CVE-2026-145240) | Istio TPROXY mTLS bypass via stale conntrack (CVE-2026-145240, HIGH, CVSS 7.4): reusing a torn-down 4-tuple matches an ESTABLISHED divert and skips Envoy as plaintext. Differential from exact rule order: vuln diverts, fixed redirects SYN… |
-| [CVE-2026-145366](https://github.com/googlesky/CVE-2026-145366) | Istio SAN identity smuggling (CVE-2026-145366, HIGH, CVSS 8.2): a mis-tagged SAN carrying a second spiffe identity is extracted as an identity crypto/x509 never saw, enabling impersonation. Differential from exact tag handling: vuln… |
-| [CVE-2026-140229](https://github.com/googlesky/CVE-2026-140229) | node-tar decompression-bomb OOM (CVE-2026-140229, HIGH): the ratio guard runs after inflation, so a 65 KB zstd archive kills the process at default options. Real-library differential: vuln SIGKILLed, fixed rejects with a catchable ratio… |
-| [CVE-2026-145364](https://github.com/googlesky/CVE-2026-145364) | Istio ambient mTLS precedence bypass (CVE-2026-145364, HIGH, CVSS 8.2): a STRICT port on a PERMISSIVE/DISABLE workload is skipped under mesh-wide STRICT, allowing plaintext. Differential from exact boolean expressions: vuln skips the rule,… |
-| [CVE-2026-144419](https://github.com/googlesky/CVE-2026-144419) | Istio HTTP/2 method-case authorization bypass (CVE-2026-144419, HIGH): the :method matcher was case-sensitive, so lowercase HTTP/2 methods bypassed DENY rules. Differential: vuln forwards, fixed matches case-insensitively. Includes lab,… |
 
 ### Open source & community
 
