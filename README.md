@@ -35,12 +35,12 @@ The lists below are generated from my public GitHub repositories — new project
 
 | Project | Description |
 | --- | --- |
+| [CVE-2026-82401](https://github.com/googlesky/CVE-2026-82401) | Gogs &lt; v0.14.4 arbitrary file write (CVE-2026-82401, CRITICAL): a branch named --output=/path makes DiffBinary write the diff to an attacker-controlled path. Differential with real git: vuln writes the file, fixed treats it as a pathspec.… |
+| [CVE-2026-108391](https://github.com/googlesky/CVE-2026-108391) | Mobile Next MCP server network exposure (CVE-2026-108391, HIGH): SSE mode bound to 0.0.0.0 with no auth exposed terminal and screenshot tools to the network. Differential from exact upstream bind decision: vuln exposed, fixed localhost.… |
+| [CVE-2026-59167](https://github.com/googlesky/CVE-2026-59167) | SunEditor sanitizer bypass (CVE-2026-59167, CRITICAL): namespaced tags such as a:b keep event-handler attributes through the code-view sanitizer. Differential from exact upstream regexes: vuln retains the tag, fixed removes it. Includes… |
 | [CVE-2026-64853](https://github.com/googlesky/CVE-2026-64853) | Versity Gateway CopyObject path traversal (CVE-2026-64853, HIGH): mismatched URL-decoding order lets an encoded ?versionId= separator fold ../ into the object key and read host files. Differential from exact upstream parsers: vuln folds… |
 | [CVE-2026-64854](https://github.com/googlesky/CVE-2026-64854) | Versity Gateway LDAP filter injection (CVE-2026-64854, CRITICAL): an unauthenticated access-key-id becomes a live LDAP filter and exfiltrates S3 secret keys. Differential from exact upstream code: vuln injects, fixed escapes. Includes lab,… |
 | [CVE-2026-104088](https://github.com/googlesky/CVE-2026-104088) | OpenBao &lt; v2.6.2 token creation via internal operation dispatching (CVE-2026-104088, CRITICAL): inline auth accepted ResolveRoleOperation and issued a token with policies. Differential from exact operation-type validation: vuln issues a… |
-| [CVE-2026-45051](https://github.com/googlesky/CVE-2026-45051) | OpenAM WebAuthn deserialization (CVE-2026-45051, CRITICAL): unrestricted deserialization of a storage attribute enables RCE as the application server. Differential from exact fix logic: vuln executes the gadget, fixed rejects with… |
-| [CVE-2026-68548](https://github.com/googlesky/CVE-2026-68548) | Algernon authorization bypass on case-insensitive filesystems (CVE-2026-68548, CRITICAL): case-sensitive HasPrefix lets /Admin/secret.lua evade the /admin gate and read protected content. Differential from exact gate: vuln reads the file,… |
-| [CVE-2026-145240](https://github.com/googlesky/CVE-2026-145240) | Istio TPROXY mTLS bypass via stale conntrack (CVE-2026-145240, HIGH, CVSS 7.4): reusing a torn-down 4-tuple matches an ESTABLISHED divert and skips Envoy as plaintext. Differential from exact rule order: vuln diverts, fixed redirects SYN… |
 
 ### Open source & community
 
