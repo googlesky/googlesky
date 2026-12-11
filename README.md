@@ -35,12 +35,12 @@ The lists below are generated from my public GitHub repositories — new project
 
 | Project | Description |
 | --- | --- |
+| [CVE-2026-145783](https://github.com/googlesky/CVE-2026-145783) | pgAdmin 4 Kerberos auth bypass (CVE-2026-145783, CRITICAL): non-Negotiate Authorization header treated as successful Kerberos auth. Differential: vuln logs in, fixed rejects. Includes lab, PoC, exploit. |
+| [CVE-2026-149483](https://github.com/googlesky/CVE-2026-149483) | Reposilite auth bypass (CVE-2026-149483, CRITICAL): empty LDAP password triggers anonymous bind, granting victim access. Differential: vuln grants access, fixed rejects. Includes lab, PoC, exploit. |
 | [CVE-2025-71481](https://github.com/googlesky/CVE-2025-71481) | Shinobi superuser auth bypass (CVE-2025-71481, CRITICAL): superAuth accepted the stored password hash as a valid password. Differential: vuln accepts stolen hash, fixed rejects. Includes lab, PoC, exploit. |
 | [CVE-2026-149213](https://github.com/googlesky/CVE-2026-149213) | Webmin authentication bypass (CVE-2026-149213, CRITICAL): CRLF injection in miniserv external-auth lets an unauthenticated attacker log in as root. Differential: vuln accepts newline password, fixed rejects. Includes lab, PoC, exploit. |
 | [CVE-2026-110801](https://github.com/googlesky/CVE-2026-110801) | ZITADEL Login V1 account pre-hijack (CVE-2026-110801, CRITICAL): forged external IdP callback fields created accounts bound to a victim identity without IdP verification. Differential: vuln creates forged account, fixed rejects. Includes… |
 | [CVE-2026-95856](https://github.com/googlesky/CVE-2026-95856) | CircleCI MCP Server command injection (CVE-2026-95856, CRITICAL): unquoted fileName in run_evaluation_tests lets callers inject shell under the server token, unauthenticated in shared-token mode. Differential: vuln emits injecting command,… |
-| [CVE-2026-110796](https://github.com/googlesky/CVE-2026-110796) | ZITADEL passkey enrollment bypass (CVE-2026-110796, CRITICAL): addU2F/verifyU2F registered credentials on identify-only sessions with no verified primary factor. Differential from exact guard: vuln enrolls, fixed rejects. Includes lab,… |
-| [CVE-2026-62970](https://github.com/googlesky/CVE-2026-62970) | Nextcloud MCP Server cross-user scope tampering (CVE-2026-62970, HIGH): username equality alone served as authentication, letting any caller who knows a victim's username read or rewrite that victim's scopes with an arbitrary password.… |
 
 ### Open source & community
 
