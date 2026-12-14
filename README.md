@@ -35,12 +35,12 @@ The lists below are generated from my public GitHub repositories — new project
 
 | Project | Description |
 | --- | --- |
+| [CVE-2026-151154](https://github.com/googlesky/CVE-2026-151154) | FusionPBX OS command injection (CVE-2026-151154, CRITICAL): quote() only quoted values with whitespace, so a whitespace-free caller ID name with shell metacharacters ran unquoted. Differential: vuln injects, fixed quotes. Includes lab,… |
 | [CVE-2026-150674](https://github.com/googlesky/CVE-2026-150674) | better-auth account takeover (CVE-2026-150674, CRITICAL): emailOTP resolves accent-variant email to victim account on accent-insensitive DBs. Differential: vuln issues OTP, fixed rejects. Includes lab, PoC, exploit. |
 | [CVE-2026-150683](https://github.com/googlesky/CVE-2026-150683) | Incus auth bypass (CVE-2026-150683, CRITICAL): forwarded requestor headers trusted, restricted cert holder impersonates admin. Differential: vuln impersonates, fixed strips. Includes lab, PoC, exploit. |
 | [CVE-2026-95858](https://github.com/googlesky/CVE-2026-95858) | CircleCI MCP Server unauthenticated remote transport exposure (CVE-2026-95858, CRITICAL): shared-token mode on a non-loopback bind. Differential: vuln starts exposed, fixed refuses. Includes lab, PoC, exploit. |
 | [CVE-2026-77402](https://github.com/googlesky/CVE-2026-77402) | Spiral Framework session id path traversal (CVE-2026-77402, CRITICAL): inert validID() accepts any sid including path traversal, arbitrary file write. Differential: vuln accepts, fixed rejects. Includes lab, PoC, exploit. |
 | [CVE-2026-145783](https://github.com/googlesky/CVE-2026-145783) | pgAdmin 4 Kerberos auth bypass (CVE-2026-145783, CRITICAL): non-Negotiate Authorization header treated as successful Kerberos auth. Differential: vuln logs in, fixed rejects. Includes lab, PoC, exploit. |
-| [CVE-2026-149483](https://github.com/googlesky/CVE-2026-149483) | Reposilite auth bypass (CVE-2026-149483, CRITICAL): empty LDAP password triggers anonymous bind, granting victim access. Differential: vuln grants access, fixed rejects. Includes lab, PoC, exploit. |
 
 ### Open source & community
 
