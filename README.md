@@ -35,12 +35,12 @@ The lists below are generated from my public GitHub repositories — new project
 
 | Project | Description |
 | --- | --- |
+| [CVE-2026-135702](https://github.com/googlesky/CVE-2026-135702) | Ueberauth Apple account takeover (CVE-2026-135702, CRITICAL): forged user callback email survives into auth.info.email. Differential: vuln returns victim email, fixed returns None. Includes lab, PoC, exploit. |
+| [CVE-2026-135912](https://github.com/googlesky/CVE-2026-135912) | Apache CXF JMS StreamMessage deserialization RCE (CVE-2026-135912, CRITICAL): readObject() invoked even when allowObjectMessages disabled. Differential: vuln deserializes, fixed does not. Includes lab, PoC, exploit. |
+| [CVE-2026-151973](https://github.com/googlesky/CVE-2026-151973) | Net-SNMP snmpd missing authorization (CVE-2026-151973, CRITICAL): VACM module silently dropped on netlink-less builds, any community string executes commands. Differential: vuln allows, fixed rejects. Includes lab, PoC, exploit. |
+| [CVE-2026-147453](https://github.com/googlesky/CVE-2026-147453) | Eclipse Mojarra c:set double-evaluation EL injection (CVE-2026-147453, CRITICAL): body re-evaluated as EL. Differential: vuln injects, fixed treats as literal. Includes lab, PoC, exploit. |
+| [CVE-2026-151641](https://github.com/googlesky/CVE-2026-151641) | ToolJet SQL injection (CVE-2026-151641, CRITICAL): unescaped column defaults and join tables. Differential: vuln injects, fixed escapes. Includes lab, PoC, exploit. |
 | [CVE-2026-151154](https://github.com/googlesky/CVE-2026-151154) | FusionPBX OS command injection (CVE-2026-151154, CRITICAL): quote() only quoted values with whitespace, so a whitespace-free caller ID name with shell metacharacters ran unquoted. Differential: vuln injects, fixed quotes. Includes lab,… |
-| [CVE-2026-150674](https://github.com/googlesky/CVE-2026-150674) | better-auth account takeover (CVE-2026-150674, CRITICAL): emailOTP resolves accent-variant email to victim account on accent-insensitive DBs. Differential: vuln issues OTP, fixed rejects. Includes lab, PoC, exploit. |
-| [CVE-2026-150683](https://github.com/googlesky/CVE-2026-150683) | Incus auth bypass (CVE-2026-150683, CRITICAL): forwarded requestor headers trusted, restricted cert holder impersonates admin. Differential: vuln impersonates, fixed strips. Includes lab, PoC, exploit. |
-| [CVE-2026-95858](https://github.com/googlesky/CVE-2026-95858) | CircleCI MCP Server unauthenticated remote transport exposure (CVE-2026-95858, CRITICAL): shared-token mode on a non-loopback bind. Differential: vuln starts exposed, fixed refuses. Includes lab, PoC, exploit. |
-| [CVE-2026-77402](https://github.com/googlesky/CVE-2026-77402) | Spiral Framework session id path traversal (CVE-2026-77402, CRITICAL): inert validID() accepts any sid including path traversal, arbitrary file write. Differential: vuln accepts, fixed rejects. Includes lab, PoC, exploit. |
-| [CVE-2026-145783](https://github.com/googlesky/CVE-2026-145783) | pgAdmin 4 Kerberos auth bypass (CVE-2026-145783, CRITICAL): non-Negotiate Authorization header treated as successful Kerberos auth. Differential: vuln logs in, fixed rejects. Includes lab, PoC, exploit. |
 
 ### Open source & community
 
