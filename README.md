@@ -35,12 +35,12 @@ The lists below are generated from my public GitHub repositories — new project
 
 | Project | Description |
 | --- | --- |
+| [CVE-2026-150239](https://github.com/googlesky/CVE-2026-150239) | rsyncwrapper OS command injection (CVE-2026-150239, CRITICAL): shell-interpreted rsync options. Differential: vuln injects, fixed validates. Includes lab, PoC, exploit. |
+| [CVE-2026-74910](https://github.com/googlesky/CVE-2026-74910) | RackTables unauthenticated RCE (CVE-2026-74910, CRITICAL): installer init_config injects PHP via unescaped MySQL params. Differential: vuln injects, fixed escapes. Includes lab, PoC, exploit. |
+| [CVE-2026-154719](https://github.com/googlesky/CVE-2026-154719) | Remix data-table SQL injection (CVE-2026-154719, CRITICAL): deserialized object treated as trusted SQL fragment. Differential: vuln injects, fixed passes as parameter. Includes lab, PoC, exploit. |
 | [CVE-2026-88821](https://github.com/googlesky/CVE-2026-88821) | Eclipse Grizzly Memcached deserialization RCE (CVE-2026-88821, CRITICAL): ObjectInputStream without ObjectInputFilter. Differential: vuln deserializes, fixed refuses. Includes lab, PoC, exploit. |
 | [CVE-2026-140097](https://github.com/googlesky/CVE-2026-140097) | Vite dev server RCE (CVE-2026-140097, CRITICAL): unescaped module id in virtual modules. Differential: vuln injects, fixed escapes. Includes lab, PoC, exploit. |
 | [CVE-2026-154161](https://github.com/googlesky/CVE-2026-154161) | Valve Source SDK incorrect authorization (CVE-2026-154161, CRITICAL): unprivileged players apply keyvalues to entities, RCE chain on sv_cheats servers. Differential: vuln allows, fixed blocks. Includes lab, PoC, exploit. |
-| [CVE-2026-152762](https://github.com/googlesky/CVE-2026-152762) | XWiki ChildrenMacro missing escaping (CVE-2026-152762, CRITICAL): guest RCE via root parameter. Differential: vuln injects, fixed escapes. Includes lab, PoC, exploit. |
-| [CVE-2026-135702](https://github.com/googlesky/CVE-2026-135702) | Ueberauth Apple account takeover (CVE-2026-135702, CRITICAL): forged user callback email survives into auth.info.email. Differential: vuln returns victim email, fixed returns None. Includes lab, PoC, exploit. |
-| [CVE-2026-135912](https://github.com/googlesky/CVE-2026-135912) | Apache CXF JMS StreamMessage deserialization RCE (CVE-2026-135912, CRITICAL): readObject() invoked even when allowObjectMessages disabled. Differential: vuln deserializes, fixed does not. Includes lab, PoC, exploit. |
 
 ### Open source & community
 
