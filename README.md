@@ -35,12 +35,12 @@ The lists below are generated from my public GitHub repositories — new project
 
 | Project | Description |
 | --- | --- |
+| [CVE-2026-156125](https://github.com/googlesky/CVE-2026-156125) | Snipe-IT auth bypass (CVE-2026-156125, CRITICAL): HTTP_-prefixed remote user header spoofing. Differential: vuln hijacks superuser, fixed refuses. Includes lab, PoC, exploit. |
 | [CVE-2026-155908](https://github.com/googlesky/CVE-2026-155908) | Agenta default credentials (CVE-2026-155908, CRITICAL): 'replace-me' placeholder grants admin access. Differential: vuln grants, fixed rejects. Includes lab, PoC, exploit. |
 | [CVE-2026-155645](https://github.com/googlesky/CVE-2026-155645) | phpxmlrpc PHP code injection (CVE-2026-155645, CRITICAL): unescaped method name in buildWrapMethodSource. Differential: vuln injects, fixed escapes. Includes lab, PoC, exploit. |
 | [CVE-2026-150239](https://github.com/googlesky/CVE-2026-150239) | rsyncwrapper OS command injection (CVE-2026-150239, CRITICAL): shell-interpreted rsync options. Differential: vuln injects, fixed validates. Includes lab, PoC, exploit. |
 | [CVE-2026-74910](https://github.com/googlesky/CVE-2026-74910) | RackTables unauthenticated RCE (CVE-2026-74910, CRITICAL): installer init_config injects PHP via unescaped MySQL params. Differential: vuln injects, fixed escapes. Includes lab, PoC, exploit. |
 | [CVE-2026-154719](https://github.com/googlesky/CVE-2026-154719) | Remix data-table SQL injection (CVE-2026-154719, CRITICAL): deserialized object treated as trusted SQL fragment. Differential: vuln injects, fixed passes as parameter. Includes lab, PoC, exploit. |
-| [CVE-2026-88821](https://github.com/googlesky/CVE-2026-88821) | Eclipse Grizzly Memcached deserialization RCE (CVE-2026-88821, CRITICAL): ObjectInputStream without ObjectInputFilter. Differential: vuln deserializes, fixed refuses. Includes lab, PoC, exploit. |
 
 ### Open source & community
 
