@@ -35,12 +35,12 @@ The lists below are generated from my public GitHub repositories — new project
 
 | Project | Description |
 | --- | --- |
+| [CVE-2026-157031](https://github.com/googlesky/CVE-2026-157031) | Redis Commander missing auth (CVE-2026-157031, CRITICAL): SSO-only config disables all auth. Differential: vuln unauth, fixed enforced. Includes lab, PoC, exploit. |
+| [CVE-2026-156964](https://github.com/googlesky/CVE-2026-156964) | Khoj insecure default VNC (CVE-2026-156964, CRITICAL): VNC on 0.0.0.0 with hard-coded password, root RCE. Differential: vuln exposes, fixed loopback. Includes lab, PoC, exploit. |
+| [CVE-2026-156554](https://github.com/googlesky/CVE-2026-156554) | Daptin auth bypass (CVE-2026-156554, CRITICAL): unauthenticated Olric cache listener on 0.0.0.0. Differential: vuln exposes, fixed loopback-only. Includes lab, PoC, exploit. |
+| [CVE-2026-156781](https://github.com/googlesky/CVE-2026-156781) | Authlib joserfc signature forgery (CVE-2026-156781, CRITICAL): prefixed public key accepted as oct key. Differential: vuln accepts, fixed rejects. Includes lab, PoC, exploit. |
+| [CVE-2026-156317](https://github.com/googlesky/CVE-2026-156317) | Floci host filesystem access (CVE-2026-156317, CRITICAL): Lambda hot-reload S3Key accepts arbitrary host path. Differential: vuln mounts, fixed rejects. Includes lab, PoC, exploit. |
 | [CVE-2026-156125](https://github.com/googlesky/CVE-2026-156125) | Snipe-IT auth bypass (CVE-2026-156125, CRITICAL): HTTP_-prefixed remote user header spoofing. Differential: vuln hijacks superuser, fixed refuses. Includes lab, PoC, exploit. |
-| [CVE-2026-155908](https://github.com/googlesky/CVE-2026-155908) | Agenta default credentials (CVE-2026-155908, CRITICAL): 'replace-me' placeholder grants admin access. Differential: vuln grants, fixed rejects. Includes lab, PoC, exploit. |
-| [CVE-2026-155645](https://github.com/googlesky/CVE-2026-155645) | phpxmlrpc PHP code injection (CVE-2026-155645, CRITICAL): unescaped method name in buildWrapMethodSource. Differential: vuln injects, fixed escapes. Includes lab, PoC, exploit. |
-| [CVE-2026-150239](https://github.com/googlesky/CVE-2026-150239) | rsyncwrapper OS command injection (CVE-2026-150239, CRITICAL): shell-interpreted rsync options. Differential: vuln injects, fixed validates. Includes lab, PoC, exploit. |
-| [CVE-2026-74910](https://github.com/googlesky/CVE-2026-74910) | RackTables unauthenticated RCE (CVE-2026-74910, CRITICAL): installer init_config injects PHP via unescaped MySQL params. Differential: vuln injects, fixed escapes. Includes lab, PoC, exploit. |
-| [CVE-2026-154719](https://github.com/googlesky/CVE-2026-154719) | Remix data-table SQL injection (CVE-2026-154719, CRITICAL): deserialized object treated as trusted SQL fragment. Differential: vuln injects, fixed passes as parameter. Includes lab, PoC, exploit. |
 
 ### Open source & community
 
