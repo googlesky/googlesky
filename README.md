@@ -35,12 +35,12 @@ The lists below are generated from my public GitHub repositories — new project
 
 | Project | Description |
 | --- | --- |
-| [CVE-2026-157031](https://github.com/googlesky/CVE-2026-157031) | Redis Commander missing auth (CVE-2026-157031, CRITICAL): SSO-only config disables all auth. Differential: vuln unauth, fixed enforced. Includes lab, PoC, exploit. |
-| [CVE-2026-156964](https://github.com/googlesky/CVE-2026-156964) | Khoj insecure default VNC (CVE-2026-156964, CRITICAL): VNC on 0.0.0.0 with hard-coded password, root RCE. Differential: vuln exposes, fixed loopback. Includes lab, PoC, exploit. |
-| [CVE-2026-156554](https://github.com/googlesky/CVE-2026-156554) | Daptin auth bypass (CVE-2026-156554, CRITICAL): unauthenticated Olric cache listener on 0.0.0.0. Differential: vuln exposes, fixed loopback-only. Includes lab, PoC, exploit. |
-| [CVE-2026-156781](https://github.com/googlesky/CVE-2026-156781) | Authlib joserfc signature forgery (CVE-2026-156781, CRITICAL): prefixed public key accepted as oct key. Differential: vuln accepts, fixed rejects. Includes lab, PoC, exploit. |
-| [CVE-2026-156317](https://github.com/googlesky/CVE-2026-156317) | Floci host filesystem access (CVE-2026-156317, CRITICAL): Lambda hot-reload S3Key accepts arbitrary host path. Differential: vuln mounts, fixed rejects. Includes lab, PoC, exploit. |
-| [CVE-2026-156125](https://github.com/googlesky/CVE-2026-156125) | Snipe-IT auth bypass (CVE-2026-156125, CRITICAL): HTTP_-prefixed remote user header spoofing. Differential: vuln hijacks superuser, fixed refuses. Includes lab, PoC, exploit. |
+| [CVE-2026-158336](https://github.com/googlesky/CVE-2026-158336) | Twenty invitation takeover (CVE-2026-158336, CRITICAL): unverified email claims pending invitation. Differential: vuln takes over, fixed rejects. Includes lab, PoC, exploit. |
+| [CVE-2026-158251](https://github.com/googlesky/CVE-2026-158251) | Proxmox VE SDN subnet command injection (CVE-2026-158251, CRITICAL): shell metacharacters in subnet ID reach ifupdown2/SNAT. Differential: vuln injects, fixed quotes. Includes lab, PoC, exploit. |
+| [CVE-2026-77229](https://github.com/googlesky/CVE-2026-77229) | Camunda 8 insecure deserialization (CVE-2026-77229, CRITICAL): Kryo JavaSerializer ignores allowlist. Differential: vuln deserializes, fixed rejects. Includes lab, PoC, exploit. |
+| [CVE-2026-93603](https://github.com/googlesky/CVE-2026-93603) | vm2 sandbox escape (CVE-2026-93603, CRITICAL): nullish this-receiver on non-strict host function. Differential: vuln delivers host global, fixed returns undefined. Includes lab, PoC, exploit. |
+| [CVE-2026-157312](https://github.com/googlesky/CVE-2026-157312) | Proxmox VE spiceterm integer overflow (CVE-2026-157312, CRITICAL): heap overflow via VD_AGENT_MONITORS_CONFIG resize. Differential: vuln overflows, fixed clamps. Includes lab, PoC, exploit. |
+| [CVE-2026-149109](https://github.com/googlesky/CVE-2026-149109) | BookStack SAML2 auth bypass (CVE-2026-149109, CRITICAL): MitM injects own cert into metadata, forges assertions. Differential: vuln accepts, fixed rejects. Includes lab, PoC, exploit. |
 
 ### Open source & community
 
