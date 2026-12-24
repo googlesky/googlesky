@@ -35,12 +35,12 @@ The lists below are generated from my public GitHub repositories — new project
 
 | Project | Description |
 | --- | --- |
+| [CVE-2026-159159](https://github.com/googlesky/CVE-2026-159159) | libopenapi-validator auth bypass (CVE-2026-159159, CRITICAL): percent-encoded paths validate against public ops. Differential: vuln bypasses, fixed agrees. Includes lab, PoC, exploit. |
+| [CVE-2026-155832](https://github.com/googlesky/CVE-2026-155832) | NocoBase privilege escalation (CVE-2026-155832, CRITICAL): member account escalates to admin via blockTemplates:link. Differential: vuln allows, fixed rejects. Includes lab, PoC, exploit. |
+| [CVE-2026-14284](https://github.com/googlesky/CVE-2026-14284) | Keras Lambda from_config code execution (CVE-2026-14284, CRITICAL): unset safe_mode treated as falsy. Differential: vuln executes bytecode, fixed refuses. Includes lab, PoC, exploit. |
+| [CVE-2026-158813](https://github.com/googlesky/CVE-2026-158813) | Milvus missing auth (CVE-2026-158813, CRITICAL): unauthenticated write to /management/config/alter. Differential: vuln alters, fixed rejects. Includes lab, PoC, exploit. |
+| [CVE-2026-158243](https://github.com/googlesky/CVE-2026-158243) | Kodbox auth bypass (CVE-2026-158243, CRITICAL): Host header spoofing in KodSSO. Differential: vuln accepts forged admin, fixed rejects. Includes lab, PoC, exploit. |
 | [CVE-2026-158336](https://github.com/googlesky/CVE-2026-158336) | Twenty invitation takeover (CVE-2026-158336, CRITICAL): unverified email claims pending invitation. Differential: vuln takes over, fixed rejects. Includes lab, PoC, exploit. |
-| [CVE-2026-158251](https://github.com/googlesky/CVE-2026-158251) | Proxmox VE SDN subnet command injection (CVE-2026-158251, CRITICAL): shell metacharacters in subnet ID reach ifupdown2/SNAT. Differential: vuln injects, fixed quotes. Includes lab, PoC, exploit. |
-| [CVE-2026-77229](https://github.com/googlesky/CVE-2026-77229) | Camunda 8 insecure deserialization (CVE-2026-77229, CRITICAL): Kryo JavaSerializer ignores allowlist. Differential: vuln deserializes, fixed rejects. Includes lab, PoC, exploit. |
-| [CVE-2026-93603](https://github.com/googlesky/CVE-2026-93603) | vm2 sandbox escape (CVE-2026-93603, CRITICAL): nullish this-receiver on non-strict host function. Differential: vuln delivers host global, fixed returns undefined. Includes lab, PoC, exploit. |
-| [CVE-2026-157312](https://github.com/googlesky/CVE-2026-157312) | Proxmox VE spiceterm integer overflow (CVE-2026-157312, CRITICAL): heap overflow via VD_AGENT_MONITORS_CONFIG resize. Differential: vuln overflows, fixed clamps. Includes lab, PoC, exploit. |
-| [CVE-2026-149109](https://github.com/googlesky/CVE-2026-149109) | BookStack SAML2 auth bypass (CVE-2026-149109, CRITICAL): MitM injects own cert into metadata, forges assertions. Differential: vuln accepts, fixed rejects. Includes lab, PoC, exploit. |
 
 ### Open source & community
 
