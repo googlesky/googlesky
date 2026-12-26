@@ -35,21 +35,21 @@ The lists below are generated from my public GitHub repositories — new project
 
 | Project | Description |
 | --- | --- |
+| [CVE-2026-160087](https://github.com/googlesky/CVE-2026-160087) | authentik auth bypass (CVE-2026-160087, CRITICAL): federated JWT username matching. Differential: vuln takes over, fixed rejects. Includes lab, PoC, exploit. |
 | [CVE-2026-159640](https://github.com/googlesky/CVE-2026-159640) | Dokploy command injection (CVE-2026-159640, CRITICAL): unsanitized patch filePath. Differential: vuln injects, fixed quotes. Includes lab, PoC, exploit. |
 | [CVE-2026-159580](https://github.com/googlesky/CVE-2026-159580) | Argo CD secret exfiltration (CVE-2026-159580, CRITICAL): Bitbucket/Azure DevOps PR generators bypass allowlist. Differential: vuln bypasses, fixed enforces. Includes lab, PoC, exploit. |
 | [CVE-2026-159278](https://github.com/googlesky/CVE-2026-159278) | PlaywrightCapture missing origin validation (CVE-2026-159278, CRITICAL): page-level route handlers bypassed by new windows. Differential: vuln unprotected, fixed protected. Includes lab, PoC, exploit. |
 | [CVE-2026-159417](https://github.com/googlesky/CVE-2026-159417) | Convex Auth account takeover (CVE-2026-159417, CRITICAL): phone provider accepts victim email. Differential: vuln takes over, fixed ignores. Includes lab, PoC, exploit. |
 | [CVE-2026-159159](https://github.com/googlesky/CVE-2026-159159) | libopenapi-validator auth bypass (CVE-2026-159159, CRITICAL): percent-encoded paths validate against public ops. Differential: vuln bypasses, fixed agrees. Includes lab, PoC, exploit. |
-| [CVE-2026-155832](https://github.com/googlesky/CVE-2026-155832) | NocoBase privilege escalation (CVE-2026-155832, CRITICAL): member account escalates to admin via blockTemplates:link. Differential: vuln allows, fixed rejects. Includes lab, PoC, exploit. |
 
 ### Open source & community
 
 | Project | Description |
 | --- | --- |
 | [vietlott-data](https://github.com/googlesky/vietlott-data) | Vietlott lottery data crawler - Auto-updated daily at midnight |
+| [mach](https://github.com/googlesky/mach) | System monitor for Linux, Windows and macOS with a one-hour memory: click the moment it stuttered and see the machine as it was then. Rust, egui. |
 | [thue-2026](https://github.com/googlesky/thue-2026) | Công cụ tính thuế thu nhập cá nhân Việt Nam miễn phí. So sánh luật thuế cũ (7 bậc) và mới 2026 (5 bậc). Tính GROSS-NET, quyết toán thuế, thưởng Tết, ESOP, thuế chứng khoán, thuế cho thuê nhà, vay mua nhà. |
 | [RG-MA2820-OpenWrt-Community](https://github.com/googlesky/RG-MA2820-OpenWrt-Community) | Community OpenWrt hybrid build system for Ruijie RG-MA2820(T), with per-device calibration, A/B rollback and wired roaming |
-| [sstop](https://github.com/googlesky/sstop) | Real-time per-process network bandwidth monitor for the terminal |
 
 <sub>Updated automatically from public repositories. Forks, archived projects, and repositories without descriptions are excluded.</sub>
 <!-- PROJECTS:END -->
