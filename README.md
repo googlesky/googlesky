@@ -35,12 +35,12 @@ The lists below are generated from my public GitHub repositories — new project
 
 | Project | Description |
 | --- | --- |
+| [CVE-2026-160651](https://github.com/googlesky/CVE-2026-160651) | sshpiper auth bypass (CVE-2026-160651, CRITICAL): TestPassword returns true without htpasswd. Differential: vuln accepts any password, fixed rejects. Includes lab, PoC, exploit. |
+| [CVE-2026-160639](https://github.com/googlesky/CVE-2026-160639) | Skyhook Radar RCE (CVE-2026-160639, CRITICAL): kubeconfig exec plugin runs on operator machine. Differential: vuln connects, fixed refuses. Includes lab, PoC, exploit. |
+| [CVE-2026-160567](https://github.com/googlesky/CVE-2026-160567) | OpenCOOP missing auth (CVE-2026-160567, CRITICAL): unauthenticated MCP tool dispatch. Differential: vuln dispatches, fixed rejects. Includes lab, PoC, exploit. |
 | [CVE-2026-160417](https://github.com/googlesky/CVE-2026-160417) | xmlseclibs signature forgery (CVE-2026-160417, CRITICAL): empty HMAC key accepted. Differential: vuln forges, fixed rejects. Includes lab, PoC, exploit. |
 | [CVE-2026-160415](https://github.com/googlesky/CVE-2026-160415) | Volumio OS command injection (CVE-2026-160415, CRITICAL): unauthenticated via Socket.IO callMethod. Differential: vuln injects, fixed validates. Includes lab, PoC, exploit. |
 | [CVE-2026-160082](https://github.com/googlesky/CVE-2026-160082) | MySqlConnector cert host validation (CVE-2026-160082, CRITICAL): deferred TLS validation allows MitM impersonation. Differential: vuln authenticates, fixed validates. Includes lab, PoC, exploit. |
-| [CVE-2026-160087](https://github.com/googlesky/CVE-2026-160087) | authentik auth bypass (CVE-2026-160087, CRITICAL): federated JWT username matching. Differential: vuln takes over, fixed rejects. Includes lab, PoC, exploit. |
-| [CVE-2026-159640](https://github.com/googlesky/CVE-2026-159640) | Dokploy command injection (CVE-2026-159640, CRITICAL): unsanitized patch filePath. Differential: vuln injects, fixed quotes. Includes lab, PoC, exploit. |
-| [CVE-2026-159580](https://github.com/googlesky/CVE-2026-159580) | Argo CD secret exfiltration (CVE-2026-159580, CRITICAL): Bitbucket/Azure DevOps PR generators bypass allowlist. Differential: vuln bypasses, fixed enforces. Includes lab, PoC, exploit. |
 
 ### Open source & community
 
