@@ -35,20 +35,20 @@ The lists below are generated from my public GitHub repositories — new project
 
 | Project | Description |
 | --- | --- |
+| [CVE-2026-161355](https://github.com/googlesky/CVE-2026-161355) | Tunarr before 2026.12.1: unauthenticated media source URI rebinding retains the victim access token (CWE-522); differential lab proves exposure on vulnerable build and block on fixed build. |
+| [CVE-2026-161211](https://github.com/googlesky/CVE-2026-161211) | nu.validator RCE (CVE-2026-161211, CRITICAL): request-supplied Schematron schema compiled by Saxon. Differential: vuln compiles, fixed rejects. Includes lab, PoC, exploit. |
+| [CVE-2026-160967](https://github.com/googlesky/CVE-2026-160967) | TestLink unauthenticated code injection (CVE-2026-160967, CRITICAL): installer writes unescaped password into config_db.inc.php. Differential: vuln injects, fixed escapes. Includes lab, PoC, exploit. |
+| [CVE-2026-160697](https://github.com/googlesky/CVE-2026-160697) | Leed unauthenticated RCE (CVE-2026-160697, CRITICAL): installPlugin missing auth check. Differential: vuln installs, fixed rejects. Includes lab, PoC, exploit. |
 | [CVE-2026-160651](https://github.com/googlesky/CVE-2026-160651) | sshpiper auth bypass (CVE-2026-160651, CRITICAL): TestPassword returns true without htpasswd. Differential: vuln accepts any password, fixed rejects. Includes lab, PoC, exploit. |
 | [CVE-2026-160639](https://github.com/googlesky/CVE-2026-160639) | Skyhook Radar RCE (CVE-2026-160639, CRITICAL): kubeconfig exec plugin runs on operator machine. Differential: vuln connects, fixed refuses. Includes lab, PoC, exploit. |
-| [CVE-2026-160567](https://github.com/googlesky/CVE-2026-160567) | OpenCOOP missing auth (CVE-2026-160567, CRITICAL): unauthenticated MCP tool dispatch. Differential: vuln dispatches, fixed rejects. Includes lab, PoC, exploit. |
-| [CVE-2026-160417](https://github.com/googlesky/CVE-2026-160417) | xmlseclibs signature forgery (CVE-2026-160417, CRITICAL): empty HMAC key accepted. Differential: vuln forges, fixed rejects. Includes lab, PoC, exploit. |
-| [CVE-2026-160415](https://github.com/googlesky/CVE-2026-160415) | Volumio OS command injection (CVE-2026-160415, CRITICAL): unauthenticated via Socket.IO callMethod. Differential: vuln injects, fixed validates. Includes lab, PoC, exploit. |
-| [CVE-2026-160082](https://github.com/googlesky/CVE-2026-160082) | MySqlConnector cert host validation (CVE-2026-160082, CRITICAL): deferred TLS validation allows MitM impersonation. Differential: vuln authenticates, fixed validates. Includes lab, PoC, exploit. |
 
 ### Open source & community
 
 | Project | Description |
 | --- | --- |
+| [thue-2026](https://github.com/googlesky/thue-2026) | Công cụ tính thuế thu nhập cá nhân Việt Nam miễn phí. So sánh luật thuế cũ (7 bậc) và mới 2026 (5 bậc). Tính GROSS-NET, quyết toán thuế, thưởng Tết, ESOP, thuế chứng khoán, thuế cho thuê nhà, vay mua nhà. |
 | [vietlott-data](https://github.com/googlesky/vietlott-data) | Vietlott lottery data crawler - Auto-updated daily at midnight |
 | [mach](https://github.com/googlesky/mach) | System monitor for Linux, Windows and macOS with a one-hour memory: click the moment it stuttered and see the machine as it was then. Rust, egui. |
-| [thue-2026](https://github.com/googlesky/thue-2026) | Công cụ tính thuế thu nhập cá nhân Việt Nam miễn phí. So sánh luật thuế cũ (7 bậc) và mới 2026 (5 bậc). Tính GROSS-NET, quyết toán thuế, thưởng Tết, ESOP, thuế chứng khoán, thuế cho thuê nhà, vay mua nhà. |
 | [RG-MA2820-OpenWrt-Community](https://github.com/googlesky/RG-MA2820-OpenWrt-Community) | Community OpenWrt hybrid build system for Ruijie RG-MA2820(T), with per-device calibration, A/B rollback and wired roaming |
 
 <sub>Updated automatically from public repositories. Forks, archived projects, and repositories without descriptions are excluded.</sub>
