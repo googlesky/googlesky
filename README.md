@@ -35,19 +35,19 @@ The lists below are generated from my public GitHub repositories — new project
 
 | Project | Description |
 | --- | --- |
+| [CVE-2026-161950](https://github.com/googlesky/CVE-2026-161950) | Twenty before 2.36.0: improper authentication via approved access domain sign-up (CWE-287); differential lab proves auto-approve bypass on vulnerable build and block on fixed build. |
+| [CVE-2026-160887](https://github.com/googlesky/CVE-2026-160887) | Pangolin before 1.26.0: cross-resource auth bypass via verifyResourceSession cache keyed only by token (CWE-287); differential lab proves bypass on vulnerable build and block on fixed build. |
 | [CVE-2026-161355](https://github.com/googlesky/CVE-2026-161355) | Tunarr before 2026.12.1: unauthenticated media source URI rebinding retains the victim access token (CWE-522); differential lab proves exposure on vulnerable build and block on fixed build. |
 | [CVE-2026-161211](https://github.com/googlesky/CVE-2026-161211) | nu.validator RCE (CVE-2026-161211, CRITICAL): request-supplied Schematron schema compiled by Saxon. Differential: vuln compiles, fixed rejects. Includes lab, PoC, exploit. |
 | [CVE-2026-160967](https://github.com/googlesky/CVE-2026-160967) | TestLink unauthenticated code injection (CVE-2026-160967, CRITICAL): installer writes unescaped password into config_db.inc.php. Differential: vuln injects, fixed escapes. Includes lab, PoC, exploit. |
 | [CVE-2026-160697](https://github.com/googlesky/CVE-2026-160697) | Leed unauthenticated RCE (CVE-2026-160697, CRITICAL): installPlugin missing auth check. Differential: vuln installs, fixed rejects. Includes lab, PoC, exploit. |
-| [CVE-2026-160651](https://github.com/googlesky/CVE-2026-160651) | sshpiper auth bypass (CVE-2026-160651, CRITICAL): TestPassword returns true without htpasswd. Differential: vuln accepts any password, fixed rejects. Includes lab, PoC, exploit. |
-| [CVE-2026-160639](https://github.com/googlesky/CVE-2026-160639) | Skyhook Radar RCE (CVE-2026-160639, CRITICAL): kubeconfig exec plugin runs on operator machine. Differential: vuln connects, fixed refuses. Includes lab, PoC, exploit. |
 
 ### Open source & community
 
 | Project | Description |
 | --- | --- |
-| [thue-2026](https://github.com/googlesky/thue-2026) | Công cụ tính thuế thu nhập cá nhân Việt Nam miễn phí. So sánh luật thuế cũ (7 bậc) và mới 2026 (5 bậc). Tính GROSS-NET, quyết toán thuế, thưởng Tết, ESOP, thuế chứng khoán, thuế cho thuê nhà, vay mua nhà. |
 | [vietlott-data](https://github.com/googlesky/vietlott-data) | Vietlott lottery data crawler - Auto-updated daily at midnight |
+| [thue-2026](https://github.com/googlesky/thue-2026) | Công cụ tính thuế thu nhập cá nhân Việt Nam miễn phí. So sánh luật thuế cũ (7 bậc) và mới 2026 (5 bậc). Tính GROSS-NET, quyết toán thuế, thưởng Tết, ESOP, thuế chứng khoán, thuế cho thuê nhà, vay mua nhà. |
 | [mach](https://github.com/googlesky/mach) | System monitor for Linux, Windows and macOS with a one-hour memory: click the moment it stuttered and see the machine as it was then. Rust, egui. |
 | [RG-MA2820-OpenWrt-Community](https://github.com/googlesky/RG-MA2820-OpenWrt-Community) | Community OpenWrt hybrid build system for Ruijie RG-MA2820(T), with per-device calibration, A/B rollback and wired roaming |
 
